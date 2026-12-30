@@ -1,0 +1,18 @@
+pr-child-japan/
+│
+├── README.md
+│
+├── docs/
+│   ├── legal-framework.md
+│   ├── research-principles.md
+│   └── official-sources.md
+│
+├── cases/
+│   ├── README.md
+│   └── CASE-2009-001.md
+│
+├── templates/
+│   └── case-template.md
+│
+└── website/
+    └── README.md
